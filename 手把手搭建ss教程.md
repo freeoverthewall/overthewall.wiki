@@ -204,4 +204,4 @@ iOS ss客户端在大陆的App Store基本都下架了，免费的目前没有�
 
 ![ss ios](https://github.com/freeoverthewall/imgs/blob/master/ss/clients/shadowsocks-ios.png)
 ## 手把手搭建ss教程总结
-至此，你已经完成了搭建自己的ss服务器+ss服务器优化+客户端配置。任何问题欢迎[提issue](https://github.com/freeoverthewall/overthewall/issues)或者给我发邮件freeoverthewall@gmail.com
+至此，你已经完成了搭建自己的ss服务器+ss服务器优化+客户端配置。任何问题欢迎[提issue](https://github.com/freeoverthewall/overthewall/issues)
